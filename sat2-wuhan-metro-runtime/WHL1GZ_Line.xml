@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- edited with XMLSpy v2006 U (http://www.altova.com) by any (any) -->
+<!-- edited with XMLSpy v2006 U (http://www.altova.com) by any (any) -->
+<!-- edited with XMLSpy v2006 U (http://www.altova.com) by any (any) -->
+<U500SystemDatabase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../QijiDat">
+	<infrastructure nameOfApplication="WHL1GZ">
+		<physicalElements>
+			<trackGroups>
+				<stations>
+					<station id="1" name="JingHeStation" shortName="001">
+						<associatedPlatform ref="001"/>
+						<associatedPlatform ref="002"/>
+						<stationCoveragezone>
+							<!-- TODO: zones collapsed in screenshot (approx. lines 14-125); paste full zone list -->
+						</stationCoveragezone>
+					</station>
+					<station id="2" name="SanDianStation" shortName="002">
+						<associatedPlatform ref="003"/>
+						<associatedPlatform ref="004"/>
+						<!-- TODO: screenshot ends here; remaining stations / closing tags missing -->
+					</station>
+				</stations>
+			</trackGroups>
+		</physicalElements>
+	</infrastructure>
+</U500SystemDatabase>

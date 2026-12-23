@@ -1,0 +1,31 @@
+<U500SystemDatabase>
+  <services>
+    <movementElements>
+      <passengerExchangeConfigurations />
+      <predefinedTrainMovements>
+        <predefinedTrainMovement id="7">
+          <runningTimes>
+            <runningTime id="0" time="90.6">
+              <trainFormationCharacteristicRefs>
+                <trainFormationCharacteristicRef ref="1" />
+              </trainFormationCharacteristicRefs>
+            </runningTime>
+          </runningTimes>
+          <predefinedStartArea ref="100" />
+          <predefinedStopArea ref="102" />
+        </predefinedTrainMovement>
+        <predefinedTrainMovement id="10">
+          <runningTimes>
+            <runningTime id="0" time="117.2">
+              <trainFormationCharacteristicRefs>
+                <trainFormationCharacteristicRef ref="1" />
+              </trainFormationCharacteristicRefs>
+            </runningTime>
+          </runningTimes>
+          <predefinedStartArea ref="116" />
+          <predefinedStopArea ref="102" />
+        </predefinedTrainMovement>
+      </predefinedTrainMovements>
+    </movementElements>
+  </services>
+</U500SystemDatabase>

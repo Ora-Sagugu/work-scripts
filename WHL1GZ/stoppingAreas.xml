@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<U500SystemDatabase>
+  <infrastructure>
+    <logicalElements>
+      <stoppingAreas>
+        <stoppingArea id="6" name="SA_3901_0" orderNumber="0" defaultStop="true">
+          <stoppingPointRefs>
+            <stoppingPointRef ref="6" />
+          </stoppingPointRefs>
+          <platformRef ref="65" />
+        </stoppingArea>
+        <stoppingArea id="4" name="SA_4001_0" orderNumber="0" defaultStop="true">
+          <stoppingPointRefs>
+            <stoppingPointRef ref="4" />
+            <stoppingPointRef ref="5" />
+          </stoppingPointRefs>
+          <platformRef ref="66" />
+        </stoppingArea>
+        <stoppingArea id="2" name="SA_4101_0" orderNumber="0" defaultStop="true">
+          <stoppingPointRefs>
+            <stoppingPointRef ref="2" />
+            <stoppingPointRef ref="3" />
+          </stoppingPointRefs>
+          <platformRef ref="68" />
+        </stoppingArea>
+        <stoppingArea id="100" name="SA_0101_0" orderNumber="0" defaultStop="true">
+          <stoppingPointRefs>
+            <stoppingPointRef ref="100" />
+            <stoppingPointRef ref="101" />
+          </stoppingPointRefs>
+          <platformRef ref="1" />
+        </stoppingArea>
+        <stoppingArea id="102" name="SA_0201_0" orderNumber="0" defaultStop="true">
+          <stoppingPointRefs>
+            <stoppingPointRef ref="102" />
+            <stoppingPointRef ref="103" />
+          </stoppingPointRefs>
+          <platformRef ref="3" />
+        </stoppingArea>
+        <stoppingArea id="104" name="SA_0301_0" orderNumber="0" defaultStop="true">
+          <stoppingPointRefs>
+            <stoppingPointRef ref="104" />
+            <stoppingPointRef ref="105" />
+          </stoppingPointRefs>
+          <platformRef ref="5" />
+        </stoppingArea>
+        <stoppingArea id="106" name="SA_0401_0" orderNumber="0" defaultStop="true">
+          <stoppingPointRefs>
+            <stoppingPointRef ref="106" />
+            <stoppingPointRef ref="107" />
+          </stoppingPointRefs>
+          <platformRef ref="7" />
+        </stoppingArea>
+        <stoppingArea id="116" name="SA_0102_0" orderNumber="0" defaultStop="true">
+          <stoppingPointRefs>
+            <stoppingPointRef ref="116" />
+            <stoppingPointRef ref="117" />
+          </stoppingPointRefs>
+          <platformRef ref="2" />
+        </stoppingArea>
+        <stoppingArea id="118" name="SA_0202_0" orderNumber="0" defaultStop="true">
+          <stoppingPointRefs>
+            <stoppingPointRef ref="118" />
+            <stoppingPointRef ref="119" />
+          </stoppingPointRefs>
+          <platformRef ref="4" />
+        </stoppingArea>
+      </stoppingAreas>
+    </logicalElements>
+  </infrastructure>
+</U500SystemDatabase>

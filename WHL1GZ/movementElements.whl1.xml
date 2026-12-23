@@ -1,0 +1,78 @@
+<U500SystemDatabase>
+  <services>
+    <movementElements>
+      <passengerExchangeConfigurations />
+      <predefinedTrainMovements>
+        <predefinedTrainMovement id="7">
+          <runningTimes>
+            <runningTime id="0" time="100">
+            <runningTime id="1" time="100">
+            <runningTime id="2" time="100">
+            <runningTime id="3" time="100">
+            <runningTime id="4" time="100">
+              <trainFormationCharacteristicRefs>
+                <trainFormationCharacteristicRef ref="1" />
+              </trainFormationCharacteristicRefs>
+            </runningTime>
+          </runningTimes>
+          <predefinedStartArea ref="100" />
+          <predefinedStopArea ref="102" />
+        </predefinedTrainMovement>
+        <predefinedTrainMovement id="10">
+          <runningTimes>
+            <runningTime id="0" time="117.2">
+              <trainFormationCharacteristicRefs>
+                <trainFormationCharacteristicRef ref="1" />
+              </trainFormationCharacteristicRefs>
+            </runningTime>
+          </runningTimes>
+          <predefinedStartArea ref="116" />
+          <predefinedStopArea ref="102" />
+        </predefinedTrainMovement>
+        <predefinedTrainMovement id="11">
+          <runningTimes>
+            <runningTime id="0" time="91.0">
+              <trainFormationCharacteristicRefs>
+                <trainFormationCharacteristicRef ref="1" />
+              </trainFormationCharacteristicRefs>
+            </runningTime>
+          </runningTimes>
+          <predefinedStartArea ref="116" />
+          <predefinedStopArea ref="118" />
+        </predefinedTrainMovement>
+        <predefinedTrainMovement id="12">
+          <runningTimes>
+            <runningTime id="0" time="90.8">
+              <!-- TODO: collapsed in screenshot (lines 42-48): trainFormationCharacteristicRefs, predefinedStartArea, predefinedStopArea -->
+            </runningTime>
+          </runningTimes>
+        </predefinedTrainMovement>
+        <predefinedTrainMovement id="13">
+          <!-- TODO: collapsed in screenshot (lines 50-60) -->
+        </predefinedTrainMovement>
+        <predefinedTrainMovement id="14">
+          <!-- TODO: collapsed in screenshot (lines 61-71) -->
+        </predefinedTrainMovement>
+        <predefinedTrainMovement id="15">
+          <!-- TODO: collapsed in screenshot (lines 72-82) -->
+        </predefinedTrainMovement>
+        <predefinedTrainMovement id="16">
+          <!-- TODO: collapsed in screenshot (lines 83-93) -->
+        </predefinedTrainMovement>
+        <predefinedTrainMovement id="17">
+          <!-- TODO: collapsed in screenshot (lines 94-104) -->
+        </predefinedTrainMovement>
+        <predefinedTrainMovement id="18">
+          <!-- TODO: collapsed in screenshot (lines 105-115) -->
+        </predefinedTrainMovement>
+        <predefinedTrainMovement id="19">
+          <!-- TODO: collapsed in screenshot (lines 116-126) -->
+        </predefinedTrainMovement>
+        <predefinedTrainMovement id="20">
+          <!-- TODO: collapsed in screenshot (line 127 onward) -->
+        </predefinedTrainMovement>
+        <!-- TODO: screenshot ends here; remaining predefinedTrainMovement entries missing -->
+      </predefinedTrainMovements>
+    </movementElements>
+  </services>
+</U500SystemDatabase>

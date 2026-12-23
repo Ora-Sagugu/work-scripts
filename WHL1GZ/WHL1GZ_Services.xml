@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 编辑使用 XMLSpy v2006 U (http://www.altova.com) 由 any (any) -->
+<U500SystemDatabase xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../QijiDataModelWith">
+	<services>
+		<regulationElements>
+			<services>
+				<!-- TODO: collapsed in screenshot (lines 6-2067); paste full content -->
+			</services>
+			<patterns>
+				<!-- TODO: collapsed in screenshot (lines 2068-7830); paste full content -->
+			</patterns>
+			<insertions>
+				<!-- TODO: collapsed in screenshot (lines 7831-7868); paste full content -->
+			</insertions>
+			<withdrawals>
+				<!-- TODO: collapsed in screenshot (lines 7869-7909); paste full content -->
+			</withdrawals>
+			<elementaryPaths>
+				<elementaryPath id="1" startDirection="Down" name="EP_STL101_PF001">
+					<startStablingRef ref="101"/>
+					<stopPlatformRef ref="001"/>
+					<switchPoints>
+						<!-- TODO: collapsed in screenshot (lines 7915-7924) -->
+					</switchPoints>
+					<timeRegulation>true</timeRegulation>
+				</elementaryPath>
+				<elementaryPath id="2" startDirection="Down" name="EP_STL101_PF002">
+					<startStablingRef ref="101"/>
+					<stopPlatformRef ref="002"/>
+					<switchPoints>
+						<!-- TODO: collapsed in screenshot (lines 7931-7940) -->
+					</switchPoints>
+					<timeRegulation>true</timeRegulation>
+				</elementaryPath>
+				<elementaryPath id="3" startDirection="Down" name="EP_STL102_PF001">
+					<startStablingRef ref="102"/>
+					<stopPlatformRef ref="001"/>
+					<switchPoints>
+						<!-- TODO: collapsed in screenshot (lines 7947-7956) -->
+					</switchPoints>
+					<timeRegulation>true</timeRegulation>
+				</elementaryPath>
+				<elementaryPath id="4" startDirection="Down" name="EP_STL102_PF002">
+					<!-- TODO: collapsed in screenshot (lines 7960-7973) -->
+				</elementaryPath>
+				<elementaryPath id="5" startDirection="Up" name="EP_PF001_STL101">
+					<!-- TODO: collapsed in screenshot (lines 7976-7989) -->
+				</elementaryPath>
+				<elementaryPath id="6" startDirection="Up" name="EP_PF001_STL102">
+					<!-- TODO: collapsed in screenshot (lines 7992-8005) -->
+				</elementaryPath>
+				<elementaryPath id="7" startDirection="Down" name="EP_PF001_PF003">
+					<!-- TODO: collapsed in screenshot (line 8008 onward) -->
+				</elementaryPath>
+				<!-- TODO: screenshot ends here; remaining elementaryPath entries missing -->
+			</elementaryPaths>
+		</regulationElements>
+	</services>
+</U500SystemDatabase>
